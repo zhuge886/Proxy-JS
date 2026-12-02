@@ -45,6 +45,16 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,ytimg.com
+DOMAIN-KEYWORD,youtube
+DOMAIN,youtubei.googleapis.com
+DOMAIN,yt3.ggpht.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,withyoutube.com
+DOMAIN-SUFFIX,youtubegaming.com
+DOMAIN-SUFFIX,yt.be
+
+# YouTubeMusic
+DOMAIN,music.youtube.com
 
 # Google Cloud 云服务
 DOMAIN-SUFFIX,cloud.google.com
