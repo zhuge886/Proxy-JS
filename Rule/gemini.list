@@ -111,3 +111,6 @@ DOMAIN-SUFFIX,nest.com
 DOMAIN-SUFFIX,fitbit.com
 DOMAIN-SUFFIX,fitbitstatic.com
 DOMAIN-SUFFIX,waymo.com
+
+# Google 中继服务
+DOMAIN,ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
